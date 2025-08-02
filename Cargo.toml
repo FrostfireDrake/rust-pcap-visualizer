@@ -1,0 +1,12 @@
+[package]
+name = "rust-pcap-visualizer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4.11.0"
+pcap-parser = "0.17.0"
+serde = {version = "1.0.219", features = ["derive"] } 
+serde_json = "1.0.142"
+tokio = { version = "1.47.1", features = ["rt-multi-thread", "macros"] }
+uuid = { version = "1.17.0", features = ["v4"] }
